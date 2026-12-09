@@ -5925,5 +5925,5 @@ local installed = 0
 for _ in pairs(ICONS) do installed += 1 end
 assert(installed == EXPECTED_ICON_COUNT, "Lucide install incomplete: " .. tostring(installed) .. "/" .. tostring(EXPECTED_ICON_COUNT) .. " icons")
 pcall(writefile, versionPath, PACK_VERSION)
-print("[ValorHub Lucide] Installed/loaded " .. tostring(installed) .. " icons.")
+print("2234")
 return ICONS
